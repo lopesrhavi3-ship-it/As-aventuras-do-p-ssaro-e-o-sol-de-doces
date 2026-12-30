@@ -1,0 +1,6 @@
+{
+  "name": "Céu dos Doces",
+  "description": "Jogo arcade de pássaro voador que salta em nuvens e planetas através de 20 níveis do céu ensolarado até o universo, com doces energéticos, superpoderes, moedas e guarda-roupa.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
